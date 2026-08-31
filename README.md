@@ -7,7 +7,7 @@ Live streamed with:
 
 - Gandharva C Kulkarni R25EJ034: https://github.com/gandharvak312
 
-- K Vamshikrishna R25EJ048 https://github.com/vamshikrishnaaa
+- K Vamshikrishna R25EJ048 https://github.com/  
 
 - K S Ruthvik R25EJ047 https://github.com/ruthvik-06a
 
@@ -24,6 +24,3 @@ What we learnt about Git lens:
 
 What we learnt about live share:
 - We learnt how to connect over live share and to collaborate on the hello.c project file
-
-
-Git Lens  

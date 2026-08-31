@@ -7,7 +7,7 @@ void greet(const char *name)
 
 int main()
 {
-    printf("Hello \n");
+    
     greet("Reva students");
     return 0;
 }
