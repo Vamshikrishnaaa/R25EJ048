@@ -1,5 +1,5 @@
 # PortfolioBuilding
-
+Activity 2
 a simple void function that executes a greet function that takes a string(name) as the parameter and prints a greeting statement along with the name.
 
 COLLABORATION LOG:
